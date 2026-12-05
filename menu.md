@@ -1,6 +1,6 @@
 # Menu Kayumanis — Desember 2026 (referensi konten)
 
-Sumber: `MENU_KAYUMANIS_DEC2026.pdf`. Kolom **Asal** dipakai untuk `--origin` di video.
+Sumber: `aset/menu/MENU_KAYUMANIS_DEC2026.pdf`. Kolom **Asal** dipakai untuk `--origin` di video.
 GF = gluten free · V = vegetarian · (A) seafood Australia · (I) seafood internasional.
 Semua harga dalam AUD.
 
