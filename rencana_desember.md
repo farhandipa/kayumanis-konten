@@ -14,6 +14,9 @@ Hashtag tetap setiap posting: `#Kayumanis #KayumanisPerth #ModernIndonesian #Per
 
 ## Minggu 1 · 8–13 Des — "A taste of the archipelago" (perkenalan)
 
+> ✅ **Selasa 8 Des 11.00 diisi Tahu Telur** (video sudah jadi: `hasil/20261208_tahu-telur/`).
+> Beef Rendang (#1) dipindah ke slot The Plate berikutnya setelah videonya dikirim.
+
 ### 1. Selasa 8 Des 11.00 — The Plate · Beef Rendang · musik `noir`
 - **Teks video:** SIGNATURE SERIES / *Slow-cooked. Deeply spiced.* / Beef Rendang — West Sumatra
 - **Rekam:** (1) rendang di wajan, diaduk pelan, uap naik · (2) plating dari atas · (3) close-up daging disuwir garpu, slow-mo · (4) piring jadi, kamera maju perlahan

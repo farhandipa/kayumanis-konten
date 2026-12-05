@@ -133,6 +133,7 @@ def main():
     ap.add_argument("--grade", choices=list(GRADES), default="luxe")
     ap.add_argument("--music", help="noir | calm | groove | warm | lounge, atau path file audio")
     ap.add_argument("--music-vol", type=float, default=0.22, help="volume musik bila ada suara asli")
+    ap.add_argument("--orig-vol", type=float, default=1.0, help="volume suara asli (mis. 0.4 = kecilkan obrolan dapur)")
     ap.add_argument("--mute", action="store_true", help="buang suara asli")
     ap.add_argument("--logo", default=LOGO if os.path.exists(LOGO) else None, help="PNG transparan untuk kartu penutup")
     ap.add_argument("--no-logo", action="store_true", help="kartu penutup teks saja")
@@ -179,11 +180,37 @@ def main():
     last = "g"
     idx = 1
 
+    # bayangan gelap lembut di belakang teks agar selalu terbaca (judul atas & nama hidangan bawah)
+    def shade(name, cy, sigma, strength, x_fade=False):
+        import numpy as np
+        from PIL import Image
+        yy = np.arange(H)[:, None] / H
+        a = strength * np.exp(-((yy - cy) / sigma) ** 2) * np.ones((1, W))
+        if x_fade:  # lebih gelap di kiri (teks rata kiri)
+            a *= np.clip(1.25 - np.arange(W)[None, :] / W, 0, 1)
+        img = np.zeros((H, W, 4), np.uint8)
+        img[..., 3] = np.clip(a * 255, 0, 255).astype(np.uint8)
+        f = os.path.join(tmp, name + ".png")
+        Image.fromarray(img, "RGBA").save(f)
+        return f
+
+    shades = []
+    if a.title or a.eyebrow:
+        shades.append((shade("sh_top", 0.255, 0.11, 0.55), 0.3, t_end))
+    if (a.dish or a.origin) and d_end - d_start > 1.5:
+        shades.append((shade("sh_bot", 0.725, 0.07, 0.50, x_fade=True), d_start - 0.1, d_end))
+    for f, st, en in shades:
+        inputs += ["-loop", "1", "-t", f"{dur:.2f}", "-i", f]
+        chain.append(f"[{idx}:v]format=yuva420p,fade=t=in:st={st:.2f}:d=0.4:alpha=1,"
+                     f"fade=t=out:st={max(en-0.4, st+0.4):.2f}:d=0.4:alpha=1[sh{idx}]")
+        chain.append(f"[{last}][sh{idx}]overlay=0:0[s{idx}]")
+        last, idx = f"s{idx}", idx + 1
+
     if a.no_logo:
         a.logo = None
     if endcard:   # layar perlahan berubah jadi hijau emerald khas Kayumanis
         inputs += ["-f", "lavfi", "-i", f"color={EMERALD}:s={W}x{H}:r=30:d={dur:.2f}"]
-        chain.append(f"[{idx}:v]format=yuva420p,fade=t=in:st={ec:.2f}:d=0.9:alpha=1,vignette=angle=PI/3.5[blk]")
+        chain.append(f"[{idx}:v]vignette=angle=PI/3.5,format=yuva420p,fade=t=in:st={ec:.2f}:d=0.9:alpha=1[blk]")
         chain.append(f"[{last}][blk]overlay=0:0[ov]")
         last, idx = "ov", idx + 1
         if a.logo:   # logo bulat + alamat + CTA
@@ -215,13 +242,13 @@ def main():
         inputs += ["-stream_loop", "-1", "-i", a.music]
         chain.append(f"[{idx}:a]atrim=0:{dur:.2f},volume={a.music_vol if has_orig else 1.0}[mus]")
         if has_orig:
-            chain.append(f"[0:a]{atempo}aresample=48000,apad[orig]")
+            chain.append(f"[0:a]{atempo}aresample=48000,volume={a.orig_vol},apad[orig]")
             chain.append(f"[orig][mus]amix=inputs=2:duration=shortest:dropout_transition=0:normalize=0,{fin},{norm}[aout]")
         else:
             chain.append(f"[mus]{fin},{norm}[aout]")
         aout = "[aout]"
     elif has_orig:
-        chain.append(f"[0:a]{atempo}apad,{fin},{norm}[aout]")
+        chain.append(f"[0:a]{atempo}volume={a.orig_vol},apad,{fin},{norm}[aout]")
         aout = "[aout]"
 
     cmd = ["ffmpeg", "-y", "-v", "error"] + inputs + ["-filter_complex", ";".join(chain), "-map", "[vout]"]
