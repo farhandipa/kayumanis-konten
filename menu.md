@@ -78,7 +78,6 @@ Es Kopi Gula Aren ($8) · Es Kopi Latte $7 · Es Teh Manis $5 · Es Teh Tarik $5
 4. **Ejaan:** Baramundi → *Barramundi* · vinagrete → *vinaigrette* · Pomegrande → *Pomegranate* ·
    Moctails → *Mocktails* · Bean sprot → *Bean sprout* · Makasar → *Makassar* ·
    "Indonesia fish cake" → *Indonesian fish cake* · "Cumi/ Bakar Madu" → *Cumi Bakar Madu*.
-5. Halaman foto berisi hidangan yang **tidak ada di daftar menu** (Udang Galah Masak Lemak,
-   Snapper Kuah Nyonya, Ayam Taliwang, Kayumanis Klappert, Tuna Parape, Soto Iga Sapi Betawi,
-   Iga Bakar Semar, Samcan Sapi, dll.) — menu baru yang akan datang?
+5. Halaman foto (halaman terakhir PDF) = **foto lama dari menu lama** → diabaikan, jangan dipakai
+   sebagai acuan hidangan maupun bahan konten.
 6. Highlight Instagram "Breakfast" ada, tetapi menu mulai pukul 11.00 — apakah masih ada sarapan?

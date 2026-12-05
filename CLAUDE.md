@@ -9,7 +9,7 @@ Kamu yang memilih bagian terbaik, mengedit, menulis semua teks, memilih musik, d
 
 ## File acuan (baca sebelum bekerja)
 - `profil_restoran.md`: fakta restoran, gaya bahasa, warna merek, CTA, hashtag
-- `menu.md`: nama hidangan, harga, daerah asal (`--origin`)
+- `menu.md`: nama hidangan, harga, daerah asal (`--origin`). Halaman foto di PDF menu = menu lama, abaikan.
 - `panduan_caption.md`: aturan hook, judul, dan caption
 - `rencana_desember.md`: rencana per video (teks, musik, caption)
 - `kalender_konten.md`: pilar & jadwal tetap (Senin tutup, tidak ada posting)
