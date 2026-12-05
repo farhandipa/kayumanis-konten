@@ -10,6 +10,7 @@ Kamu yang memilih bagian terbaik, mengedit, menulis semua teks, memilih musik, d
 ## File acuan (baca sebelum bekerja)
 - `profil_restoran.md`: fakta restoran, gaya bahasa, warna merek, CTA, hashtag
 - `menu.md`: nama hidangan, harga, daerah asal (`--origin`). Halaman foto di PDF menu = menu lama, abaikan.
+- `deskripsi_hidangan.md`: **deskripsi resmi hidangan, acuan utama caption** (daerah = inspirasi)
 - `panduan_caption.md`: aturan hook, judul, dan caption
 - `rencana_desember.md`: rencana per video (teks, musik, caption)
 - `kalender_konten.md`: pilar & jadwal tetap (Senin tutup, tidak ada posting)
@@ -47,8 +48,10 @@ Kamu yang memilih bagian terbaik, mengedit, menulis semua teks, memilih musik, d
 10. Bila repo git tersedia: commit (tanpa video mentah) dan push.
 
 ## Aturan teks
-- Fakta (harga, jam, acara, promo) **hanya dari file acuan**. Jangan mengarang. Bila belum ada
-  (mis. set menu NYE), tulis `[mohon dikonfirmasi]` dan tanyakan ke pemilik.
+- Fakta (harga, jam, bahan, cara masak, acara, promo) **hanya dari file acuan**. Jangan mengarang
+  angka/klaim seperti "12 rempah", "8 jam", "resep turun-temurun". Daerah ditulis sebagai inspirasi
+  ("inspired by…", "a Kayumanis take on…"). Bila belum ada
+  (mis. set menu NYE, harga hidangan baru), tulis `[mohon dikonfirmasi]` dan tanyakan ke pemilik.
 - Tanpa emoji kecuali 📍. Tanpa "best in Perth", "cheap", "yummy".
 - Sebut Halal / BYO / by the river bila relevan.
 - Wajah tamu: ingatkan pemilik untuk memastikan ada izin.

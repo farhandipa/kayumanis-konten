@@ -33,8 +33,8 @@ Instruksi kerja Claude ada di `CLAUDE.md` (otomatis dibaca setiap sesi baru).
 ```bash
 python3 edit_video.py masuk/v1.mp4 --preview          # tinjau isi video (lembar kontak)
 python3 edit_video.py masuk/v1.mp4 \
-    --eyebrow "Signature Series" --title "Twelve spices. Eight hours." \
-    --dish "Beef Rendang" --origin "Padang, West Sumatra" \
+    --eyebrow "Signature Series" --title "Slow-cooked. Deeply spiced." \
+    --dish "Beef Rendang" --origin "West Sumatra" \
     --music noir --start 2 --end 20 --out hasil/v1_final.mp4
 ```
 Musik: `noir` `calm` `groove` `warm` `lounge`. Opsi lain: `--speed 0.8` (slow-mo),

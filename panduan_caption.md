@@ -2,11 +2,20 @@
 
 Prinsip: **sedikit kata, banyak makna.** Tenang, percaya diri, tidak berteriak.
 
+## 0. Fakta & sumber (WAJIB)
+- Deskripsi hidangan diambil dari **`deskripsi_hidangan.md`** (teks resmi restoran) atau `menu.md`.
+  Boleh diringkas/diperhalus, tetapi **jangan menambah fakta** (jumlah rempah, lama memasak,
+  bahan, "resep turun-temurun") yang tidak tertulis di sana.
+- Daerah adalah **inspirasi**, bukan klaim keaslian: tulis *"inspired by the … of West Sumatra"*
+  atau *"a Kayumanis take on …"*, bukan *"authentic"* / *"traditional recipe from …"*.
+- Gaya: dasar formal & elegan, tetapi boleh meminjam kehangatan deskripsi resmi
+  (*"comforting"*, *"familiar at heart, with a little twist"*).
+
 ## 1. Teks di video
 | Bagian | Aturan | Contoh |
 |---|---|---|
 | Eyebrow (`--eyebrow`) | 1–3 kata, nama seri/kategori | SIGNATURE SERIES · FROM THE KITCHEN · THE EVENING · NEW ON THE MENU |
-| Judul (`--title`) | 2–6 kata, puitis, diakhiri titik | "Twelve spices. Eight hours." · "Fire, smoke, patience." · "Every occasion, honoured." |
+| Judul (`--title`) | 2–6 kata, puitis, diakhiri titik | "Slow-cooked. Deeply spiced." · "Fire, smoke, patience." · "Every occasion, honoured." |
 | Hidangan (`--dish`) | nama asli Indonesia | Beef Rendang · Sate Lilit · Tuna Gohu |
 | Asal (`--origin`) | daerah, provinsi | Padang, West Sumatra · Bali · Manado, North Sulawesi |
 | CTA (`--cta`) | satu kalimat tenang | "Reservations via the link in bio" |
@@ -24,13 +33,12 @@ Prinsip: **sedikit kata, banyak makna.** Tenang, percaya diri, tidak berteriak.
 [5–7 hashtag]
 ```
 Contoh:
-> Patience is the oldest ingredient in Minangkabau cooking.
+> Some dishes simply cannot be rushed.
 >
-> Our rendang begins with twelve hand-ground spices and is braised gently in coconut
-> milk for eight hours, until the beef is tender and the sauce turns deep and dark.
-> A recipe of ceremony, served for your evening.
+> Rich, slow-cooked beef, inspired by the rendang of West Sumatra, with deep, warming
+> spices in every piece. A favourite of the archipelago, served for your evening.
 >
-> Beef Rendang — Padang, West Sumatra
+> Beef Rendang — West Sumatra
 > 📍 132 Terrace Road, Perth · By the river · BYO
 > Reservations via the link in bio.
 >

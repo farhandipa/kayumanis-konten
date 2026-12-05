@@ -1,14 +1,14 @@
 # Menu Kayumanis — Desember 2026 (referensi konten)
 
-Sumber: `aset/menu/MENU_KAYUMANIS_DEC2026.pdf`. Kolom **Asal** dipakai untuk `--origin` di video.
+Sumber: `aset/menu/MENU_KAYUMANIS_DEC2026.pdf`. Deskripsi resmi & 6 hidangan baru: `deskripsi_hidangan.md`. Kolom **Asal** dipakai untuk `--origin` di video.
 GF = gluten free · V = vegetarian · (A) seafood Australia · (I) seafood internasional.
 Semua harga dalam AUD.
 
 ## ⭐ Hidangan utama untuk konten (hero)
 | Hidangan | Asal (`--origin`) | Kenapa menarik untuk konten |
 |---|---|---|
-| **Beef Rendang** $28 GF | Padang, West Sumatra | Ikon dunia, dimasak berjam-jam → cerita "kesabaran" |
-| **Sup Buntut Signature** $28 GF | Java | Signature, uap & kuah bening → slow-mo menuang kuah |
+| **Beef Rendang** $28 GF | West Sumatra | Ikon dunia; menu: "rich, slow cooked beef" → cerita "kesabaran" |
+| **Sop Buntut Signature** $28 GF | Indonesia | Signature, uap & kuah bening → slow-mo menuang kuah |
 | **Sate Beef Maranggi** $28 GF | Purwakarta, West Java | Api, asap, bara → pilar The Craft |
 | **Nasi Bakul Iga Bakar** $28 GF | Java | Disajikan di bakul bambu → visual unik |
 | **Kambing Bakar Sambal Bajak** $29 GF | Central Java | Lamb shank karamel, kecap meleleh |
@@ -20,10 +20,14 @@ Semua harga dalam AUD.
 | **Baramundi Gulai Minang** $36 GF | West Sumatra | Ikan utuh → visual mewah |
 | **Arancini Gulai Domba** $24 | Italy meets Sumatra | **Modern twist** paling kuat — inti "Modern Indonesian" |
 | **Bubur Sumsum Pannacotta** $9 | Java, reimagined | Modern twist dessert |
-| **Pisang Ijo Ube** $15 | Makassar, South Sulawesi | Warna hijau-ungu yang fotogenik |
+| **Pisang Ijo Ubee** $15 | Makassar, South Sulawesi | Warna hijau-ungu yang fotogenik |
 | **Apple Cinnamon** $8 | Kayumanis signature | Minuman "kayu manis" = nama restoran → cerita merek |
 | **Klepon Latte** $8 | Java, reimagined | Kue klepon jadi minuman → modern twist |
 | **Es Kopi Gula Aren** $8 | Indonesia | Tuang susu slow-mo → konten pagi/siang |
+
+## Calon hero baru (menunggu konfirmasi — lihat `deskripsi_hidangan.md`)
+Sop Iga Konro (keluak, kuah gelap → sangat cocok gaya Luxe) · Seafood Saus Padang (pesta seafood untuk grup/acara) ·
+Bakmi Bebek Asap · Empal Gentong · Kepiting Soka Bumbu Asap · Asam Asam Ikan
 
 ## Special Lunch — Selasa–Jumat, 11.00–15.00 ($20–25)
 Nasi Bali $25 · Nasi Lemak $20 · Ayam Penyet $25 · Ayam Bakar $25 · Nasi Goreng $20 ·

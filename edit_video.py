@@ -10,8 +10,8 @@ Urutan dalam video:
   -3.5 s  kartu penutup  : layar menghitam -> Kayumanis / MODERN INDONESIAN · PERTH / CTA
 
 Contoh:
-  python3 edit_video.py masuk/v1.mp4 --eyebrow "Signature Series" --title "Twelve spices. Eight hours." \
-      --dish "Beef Rendang" --origin "Padang, West Sumatra" --cta "Reservations via the link in bio" \
+  python3 edit_video.py masuk/v1.mp4 --eyebrow "Signature Series" --title "Slow-cooked. Deeply spiced." \
+      --dish "Beef Rendang" --origin "West Sumatra" --cta "Reservations via the link in bio" \
       --music noir --out hasil/v1.mp4
 
   python3 edit_video.py masuk/v1.mp4 --preview     # lembar kontak 3x3 untuk ditinjau

@@ -15,14 +15,14 @@ Hashtag tetap setiap posting: `#Kayumanis #KayumanisPerth #ModernIndonesian #Per
 ## Minggu 1 · 8–13 Des — "A taste of the archipelago" (perkenalan)
 
 ### 1. Selasa 8 Des 11.00 — The Plate · Beef Rendang · musik `noir`
-- **Teks video:** SIGNATURE SERIES / *Twelve spices. Eight hours.* / Beef Rendang — Padang, West Sumatra
+- **Teks video:** SIGNATURE SERIES / *Slow-cooked. Deeply spiced.* / Beef Rendang — West Sumatra
 - **Rekam:** (1) rendang di wajan, diaduk pelan, uap naik · (2) plating dari atas · (3) close-up daging disuwir garpu, slow-mo · (4) piring jadi, kamera maju perlahan
 - **Caption:**
   > Patience is the oldest ingredient in Minangkabau cooking.
   >
-  > Our rendang is braised slowly in coconut milk and hand-ground spices until the beef is tender and the sauce turns deep and dark. A dish of ceremony from West Sumatra, now by the river in Perth.
+  > Rich, slow-cooked beef, inspired by the rendang of West Sumatra. Deep, warming spices and a sauce cooked down until every piece is coated in flavour. Now by the river in Perth.
   >
-  > Beef Rendang — Padang, West Sumatra
+  > Beef Rendang — West Sumatra
   > 📍 132 Terrace Road, Perth · Halal · BYO
   > Reservations via Google or the link in bio.
   >
@@ -34,7 +34,7 @@ Hashtag tetap setiap posting: `#Kayumanis #KayumanisPerth #ModernIndonesian #Per
 - **Caption:**
   > Some flavours can only be made over fire.
   >
-  > Beef rump, marinated in coriander and sweet soy, then grilled over open flame the way it has been done in Purwakarta for generations.
+  > Beef rump, marinated in coriander and sweet soy, then grilled over open flame, inspired by the sate maranggi of Purwakarta in West Java.
   >
   > Sate Beef Maranggi — Purwakarta, West Java
   > 📍 132 Terrace Road, Perth
@@ -115,7 +115,7 @@ Hashtag tetap setiap posting: `#Kayumanis #KayumanisPerth #ModernIndonesian #Per
 - **Caption:**
   > What happens when a Sicilian classic meets a Sumatran curry?
   >
-  > Golden arancini, filled with slow-braised lamb and finished with a fragrant gulai sauce. The familiar crunch of Italy, the warm, layered spices of Indonesia.
+  > Golden arancini meets slow-braised lamb and a fragrant gulai sauce: the familiar crunch of a new favourite with the warm, layered spices of Indonesian curry.
   >
   > Arancini Gulai Domba
   > 📍 132 Terrace Road, Perth
@@ -168,9 +168,9 @@ Hashtag tetap setiap posting: `#Kayumanis #KayumanisPerth #ModernIndonesian #Per
 - **Teks:** SOMETHING SWEET / *Green, gold and violet.* / Pisang Ijo Ube — Makassar, South Sulawesi
 - **Rekam:** (1) crepe pandan hijau membungkus pisang · (2) dipotong, warna ube ungu terlihat · (3) santan dituang · (4) piring jadi
 - **Caption:**
-  > Pisang ijo is a beloved dessert from Makassar: banana wrapped in green pandan crepe and served with coconut milk.
+  > A Kayumanis take on Makassar's classic pisang ijo.
   >
-  > We add soft, sweet ube for a modern finish.
+  > Soft banana wrapped in a green pandan roll meets smooth purple sweet potato, coconut milk and a touch of cocopandan sweetness: familiar at heart, with a little twist.
   >
   > Pisang Ijo Ube — Makassar, South Sulawesi
   > 📍 132 Terrace Road, Perth
@@ -181,15 +181,15 @@ Hashtag tetap setiap posting: `#Kayumanis #KayumanisPerth #ModernIndonesian #Per
 
 ## Minggu 4 · 29 Des – 3 Jan — Tahun Baru
 
-### 13. Selasa 29 Des 11.00 — The Plate · Sup Buntut Signature · musik `noir`
-- **Teks:** SIGNATURE SERIES / *Comfort, slowly made.* / Sup Buntut — Java
+### 13. Selasa 29 Des 11.00 — The Plate · Sop Buntut Signature · musik `noir`
+- **Teks:** SIGNATURE SERIES / *Comfort, slowly made.* / Sop Buntut Signature — Indonesia
 - **Rekam:** (1) kuah dituang ke mangkuk, uap — slow-mo · (2) close-up buntut · (3) sambal & jeruk nipis · (4) mangkuk jadi
 - **Caption:**
-  > Our signature oxtail soup is simmered for hours into a clear, aromatic broth.
+  > A familiar Indonesian favourite, built around tender oxtail and a comforting, aromatic broth.
   >
-  > The bowl Indonesians turn to for comfort, served here by the river.
+  > Hearty, warming and full of the kind of flavour that makes you want to finish every last spoonful.
   >
-  > Sup Buntut Signature
+  > Sop Buntut Signature
   > 📍 132 Terrace Road, Perth · Halal
   >
   > + #OxtailSoup #ComfortFood
