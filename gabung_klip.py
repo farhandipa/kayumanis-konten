@@ -5,8 +5,10 @@ Gabungkan beberapa klip mentah menjadi satu video vertikal 1080x1920 (bahan untu
 Setiap klip boleh dipotong: path@mulai-akhir  (detik). Contoh:
   python3 gabung_klip.py masuk/a.mp4@2-6 masuk/b.mov@0-4.5 masuk/c.mp4 --out masuk/gabung.mp4
 
-Opsi:
-  --speed 0.8 klip tertentu: path@mulai-akhir*0.8  (slow motion untuk klip itu saja)
+Opsi per klip:
+  path@mulai-akhir*0.8   slow motion untuk klip itu saja
+  path@mulai-akhir~0     volume suara asli klip itu (0 = bisu, 1.5 = lebih keras). Boleh digabung: @2-6*0.8~0
+Opsi umum:
   --xfade 0.3  durasi transisi halus antar-klip (0 = potongan langsung)
 """
 import argparse, json, os, subprocess, sys, tempfile
@@ -35,7 +37,10 @@ def probe(path):
 
 
 def parse(spec):
-    speed = 1.0
+    speed, vol = 1.0, 1.0
+    if "~" in spec.rsplit("@", 1)[-1]:
+        spec, v = spec.rsplit("~", 1)
+        vol = float(v)
     if "*" in spec.rsplit("@", 1)[-1]:
         spec, sp = spec.rsplit("*", 1)
         speed = float(sp)
@@ -44,11 +49,11 @@ def parse(spec):
         path, rng = spec.rsplit("@", 1)
         a, _, b = rng.partition("-")
         start, end = float(a or 0), (float(b) if b else None)
-    return path, start, end, speed
+    return path, start, end, speed, vol
 
 
 def normalise(spec, out):
-    path, start, end, speed = parse(spec)
+    path, start, end, speed, vol = parse(spec)
     w, h, dur, has_a = probe(path)
     end = min(end or dur, dur)
     if h / w >= 1.3:
@@ -61,7 +66,7 @@ def normalise(spec, out):
     if not has_a:
         cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
     at = f"atempo={speed}," if 0.5 <= speed <= 2 and speed != 1 else ""
-    af = f"[{0 if has_a else 1}:a]{at}aresample=48000,aformat=channel_layouts=stereo[a]"
+    af = f"[{0 if has_a else 1}:a]{at}aresample=48000,aformat=channel_layouts=stereo,volume={vol}[a]"
     cmd += ["-filter_complex", f"[0:v]{vf}[v];{af}", "-map", "[v]", "-map", "[a]",
             "-t", f"{(end - start) / speed:.3f}", "-c:v", "libx264", "-crf", "16", "-preset", "fast",
             "-c:a", "aac", "-b:a", "192k", out]

@@ -16,6 +16,9 @@ Hashtag tetap setiap posting: `#Kayumanis #KayumanisPerth #ModernIndonesian #Per
 
 > ✅ **Selasa 8 Des 11.00 diisi Tahu Telur** (video sudah jadi: `hasil/20261208_tahu-telur/`).
 > Beef Rendang (#1) dipindah ke slot The Plate berikutnya setelah videonya dikirim.
+>
+> ✅ **Kamis 10 Des 17.00 diisi Rujak Mangga Kepiting Soka** (`hasil/20261210_rujak-mangga-kepiting-soka/`).
+> Sate Beef Maranggi (#2) dipindah ke slot The Craft berikutnya.
 
 ### 1. Selasa 8 Des 11.00 — The Plate · Beef Rendang · musik `noir`
 - **Teks video:** SIGNATURE SERIES / *Slow-cooked. Deeply spiced.* / Beef Rendang — West Sumatra

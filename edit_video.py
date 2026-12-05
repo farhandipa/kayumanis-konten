@@ -172,9 +172,10 @@ def main():
     T.add(a.title, SERIF_ITALIC, 92, 0.6, t_end, "h*0.19+72", wrap=20)
     d_start, d_end = t_end + 0.3, (ec - 0.2 if endcard else dur - 0.3)
     if d_end - d_start > 1.5:
-        T.add(a.dish, SERIF_MED, 54, d_start, d_end, "h*0.70", x="90", align="L", wrap=24)
+        dish_lines = max(1, len(textwrap.wrap(a.dish, width=16))) if a.dish else 0
+        T.add(a.dish, SERIF_MED, 54, d_start, d_end, "h*0.70", x="90", align="L", wrap=16)
         T.add(spaced(a.origin) if a.origin else "", SANS_LIGHT, 26, d_start + 0.15, d_end,
-              "h*0.70+80" if len(a.dish) <= 24 else "h*0.70+150", x="92", align="L", color=GOLD, wrap=0)
+              f"h*0.70+{20 + 70 * dish_lines}", x="92", align="L", color=GOLD, wrap=0)
     look = GRADES[a.grade] + ["fade=t=in:st=0:d=0.6"]
     chain.append("[base]" + ",".join(look) + "[g]")
     last = "g"

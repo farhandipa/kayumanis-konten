@@ -34,8 +34,12 @@ Kamu yang memilih bagian terbaik, mengedit, menulis semua teks, memilih musik, d
    (`*0.7` = slow motion untuk tuangan/asap).
 5. **Edit**:
    `python3 edit_video.py <bahan> --eyebrow ".." --title ".." --dish ".." --origin ".." --music <noir|calm|groove|warm|lounge> --out hasil/<folder>/video.mp4`
-   Buang suara asli (`--mute`) bila isinya obrolan/bising. Pertahankan suara bila desis, bara, atau tuangan.
-6. **Periksa hasil (wajib)**: lihat frame di detik ~1.5 (judul), tengah (nama hidangan), dan akhir
+   **Suara**: pilih per klip di `gabung_klip.py` dengan `~volume` (`a.mov@2-5~1` desis dipertahankan,
+   `b.mov@0-3~0` dibisukan). Pertahankan hanya desis/bara/tuangan; bisukan obrolan, dengung exhaust,
+   bunyi timbangan. Lalu `edit_video.py --orig-vol 1 --music-vol 0.55`. Cek hasil per detik:
+   porsi energi >3 kHz ≈0.3 = desis terdengar.
+6. **Periksa hasil (wajib)**: lihat frame dari SELURUH durasi (setiap ~2.5 dtk), bukan hanya akhir:
+   judul ~1.5 dtk, tengah (nama hidangan), dan akhir
    (kartu penutup). Pastikan teks tidak menutupi makanan, tidak terpotong, dan gambar tidak terlalu gelap.
    Bila terlalu gelap, pakai `--grade bright` atau buat ulang. Perbaiki sebelum dikirim.
 7. **Paket hasil** di `hasil/YYYYMMDD_<slug>/`:
